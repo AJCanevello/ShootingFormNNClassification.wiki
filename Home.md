@@ -4,4 +4,4 @@ This GitHub repository is associated with A. Canevello and Y. Liu, ``Handgun Sho
 
 The paper is available on the Internet Archive: https://archive.org/details/canevello-a.-liu-y.-2024-handgun-shooting-form-error-detection-using-neural-networks
 
-The video dataset is available on Google Drive:
+The video dataset and notebooks are available for download here.
